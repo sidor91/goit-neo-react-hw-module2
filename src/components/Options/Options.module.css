@@ -1,0 +1,11 @@
+.feedbackOptionsList {
+  list-style: none;
+  display: flex;
+  padding: 0px;
+  /* grid: 4px; */
+}
+
+.feedbackOptionsList button {
+  margin-right: 8px;
+  text-transform: capitalize;
+}

@@ -1,0 +1,8 @@
+.feedbackList {
+  list-style: none;
+  padding: 0px;
+}
+
+.feedbackList li {
+  text-transform: capitalize;
+}
